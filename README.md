@@ -9,6 +9,22 @@ This is a beta. Guides: [Español](LEEME.txt) · [Português](LEIAME.txt)
 Found a problem? [Open an issue](https://github.com/agustinfolla/CabDeck/issues) with your truck, your map and `CabDeck.log`.
 
 
+## Screens
+
+Own design for each truck brand. These are the plugin's real screens with sample data, not in-game screenshots.
+
+**Home**
+![Home screen for each brand](images/home.png)
+
+**Navigation and route alerts** (sample map; in the game you see its own GPS)
+![Navigation screen for each brand](images/navigation.png)
+
+**Music**
+![Music screen for each brand](images/music.png)
+
+**Phone**
+![Phone screens for each brand](images/phone.png)
+
 ## Requirements
 - Windows 10 or 11, 64-bit.
 - Euro Truck Simulator 2, 64-bit, DirectX 11. Tested on version 1.62.
