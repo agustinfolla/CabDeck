@@ -1,6 +1,6 @@
-# CabDeck
+# CabDeck: CarPlay-style screen & GPS for Euro Truck Simulator 2
 
-Infotainment screen plugin for Euro Truck Simulator 2. Free, and made to work with any map.
+A free CarPlay-style infotainment screen on your truck's own display: live GPS, toll and roundabout alerts, Spotify and other music, a simulated phone and Discord buttons. It is a plugin, so there is no mod to activate, and it is made to work with any map. For ETS2 1.62.
 
 **[Download CabDeck](https://github.com/agustinfolla/CabDeck/releases)** (get the ZIP, not "Source code")
 
@@ -95,7 +95,7 @@ CabDeck_gps folder. Nothing else is left behind.
 It sends nothing over the internet. In its folder it keeps the settings, a log and up to 12 GPS
 pictures per session, used to fix the alerts.
 
-Independent project. Not affiliated with SCS Software, Discord, Spotify or the truck makers.
+Independent project. Not affiliated with SCS Software, Apple, Discord, Spotify or the truck makers. CarPlay is a trademark of Apple Inc.
 Use at your own risk.
 
 
