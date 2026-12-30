@@ -1,0 +1,26 @@
+CABDECK LICENSE
+Copyright (C) 2026 the author of CabDeck. All rights reserved.
+
+ENGLISH
+You may: download and use CabDeck for free, and show it in videos, streams and screenshots,
+including monetized ones.
+You may not, without written permission from the author:
+- modify, decompile or reverse engineer CabDeck, except where the law allows it regardless;
+- upload it to other sites, include it in packs or share modified copies (share the official link);
+- sell it, charge for it or put it behind a paywall;
+- present it as your own work or remove this notice.
+CabDeck is provided "as is", without warranty of any kind. You use it at your own risk; to the extent
+the law allows, the author is not liable for any damage arising from its use.
+The parts listed in THIRD-PARTY.txt keep their own licenses.
+
+ESPANOL
+Podes: descargar y usar CabDeck gratis, y mostrarlo en videos, transmisiones y capturas, tambien
+si ganas dinero con ellos.
+No podes, sin permiso escrito del autor:
+- modificar, descompilar ni hacer ingenieria inversa de CabDeck, salvo donde la ley lo permita igual;
+- subirlo a otros sitios, meterlo en paquetes ni repartir copias modificadas (comparti el enlace oficial);
+- venderlo, cobrarlo ni ponerlo detras de un pago;
+- presentarlo como propio ni quitar este aviso.
+CabDeck se entrega "tal cual", sin garantias. Se usa bajo tu responsabilidad; hasta donde la ley lo
+permita, el autor no responde por danos derivados de su uso.
+Las partes nombradas en THIRD-PARTY.txt conservan sus propias licencias.

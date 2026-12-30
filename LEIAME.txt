@@ -1,0 +1,35 @@
+CABDECK 0.20 beta - tela multimidia para Euro Truck Simulator 2
+Gratis. E um plugin, nao um mod: nao aparece no Gerenciador de mods.
+
+REQUISITOS: Windows 10 ou 11 de 64 bits; ETS2 de 64 bits com DirectX 11 (testado na 1.62).
+
+INSTALAR
+1. Feche o jogo.
+2. Na Steam: botao direito no jogo > Gerenciar > Explorar arquivos locais.
+3. Entre em  bin\win_x64  e abra a pasta  plugins.  Se nao existir, crie.
+4. Copie  CabDeck.dll  para la (somente esse arquivo).
+5. Abra o jogo e aceite o aviso do SDK.
+
+DESINSTALAR: feche o jogo e apague CabDeck.dll, CabDeck.ini, CabDeck.log e a pasta
+CabDeck_gps.
+
+CONTROLES
+- Controle: L1 + R1 abre, direcional move, X escolhe, Circulo sai (Xbox: LB + RB, A e B).
+  O Steam Input precisa estar ativado.
+- Teclado e mouse: F8 abre e fecha. Shift + F8 esconde ou mostra a telinha.
+
+O QUE TRAZ: GPS grande com qualquer mapa, avisos ate uns 10 km antes, musica, telefone simulado,
+botoes para o Discord, clima, luz da cabine e dados da viagem. Idioma em: Tela > Idioma.
+
+CAMINHOES: nos modernos aparece na tela do caminhao; nos outros, em uma telinha que voce move.
+
+COMBOIO: os outros jogadores nao precisam ter. No TruckersMP, pergunte antes ao suporte.
+
+PROBLEMAS: se o jogo fechar com outros plugins, teste desativar a sobreposicao da Steam. Para
+relatar, envie CabDeck.log, o caminhao, o mapa e uma captura. Nada e enviado pela internet.
+
+PROTECAO: o arquivo e assinado e nao carrega se for modificado. Os ajustes sao feitos na tela.
+Gratis, mas nao pode ser modificado, vendido nem reenviado. Veja LICENSE.txt.
+
+Projeto independente, sem relacao com SCS Software, Discord, Spotify ou fabricantes.
+Use por sua conta e risco.

@@ -1,0 +1,72 @@
+CABDECK 0.20 beta - pantalla multimedia para Euro Truck Simulator 2
+Gratis. Es un plugin, no un mod: no se activa en el Administrador de mods.
+
+QUE NECESITAS
+- Windows 10 u 11 de 64 bits.
+- Euro Truck Simulator 2 de 64 bits con DirectX 11. Probado en la version 1.62.
+
+INSTALAR
+1. Cerra el juego.
+2. En Steam: clic derecho en Euro Truck Simulator 2 > Administrar > Ver archivos locales.
+3. Entra en  bin\win_x64  y abri la carpeta  plugins.  Si no existe, creala.
+4. Copia ahi  CabDeck.dll  (solo ese archivo).
+5. Abri el juego y acepta el aviso de "funciones avanzadas del SDK".
+
+ACTUALIZAR: cerra el juego y reemplaza el archivo.
+DESINSTALAR: cerra el juego y borra de esa carpeta CabDeck.dll, CabDeck.ini,
+CabDeck.log y la carpeta CabDeck_gps. No queda nada mas.
+
+COMO SE USA
+- Joystick: L1 + R1 abre el control, la cruceta mueve, X elige y Circulo sale
+  (en Xbox: LB + RB, A y B). Tiene que estar activado Steam Input.
+- Teclado y mouse: F8 abre y cierra el control; el mouse elige.
+- Mayus + F8 oculta o muestra la pantallita.
+
+QUE TRAE
+- Navegacion: el GPS del juego en grande, con zoom y relieve del camino recorrido.
+  Usa la imagen del propio juego, por eso no depende de que mapa tengas.
+- Avisos de ruta hasta unos 10 km antes (de los que marca el GPS): peajes, rotondas,
+  fronteras, ferries, talleres y descansos.
+- Musica: muestra y maneja lo que suena en Spotify, el navegador u otros programas.
+- Telefono simulado: base, taller, cliente y casa te hablan con datos reales del viaje.
+- Botones de microfono y auricular para Discord.
+- Clima con sonido (decorativo), luz de cabina, datos del viaje y del camion.
+- Disenos propios para Scania, Volvo, DAF, MAN, Mercedes-Benz, Renault Trucks e IVECO.
+- Espanol, ingles y portugues: Pantalla > Idioma.
+
+EN QUE CAMIONES
+- En los modernos aparece en la pantalla del camion.
+- En los demas aparece una pantallita que podes mover: Pantalla > Acomodar la pantallita.
+- Si no aparece donde queres: Pantalla > Probar la siguiente pantalla.
+
+DISCORD (opcional)
+1. En Discord: Ajustes > Atajos de teclado > Agregar. Accion: Silenciar.
+2. Abri "Discord setup.cmd", elegi 1 y toca "Grabar atajo" en Discord. Espera 10 segundos.
+3. Repeti con la accion Ensordecer y la opcion 2.
+
+CONVOY Y MULTIJUGADOR
+- En Convoy los demas no necesitan tenerlo: solo lo ves vos.
+- En TruckersMP no lo uses sin preguntar antes al soporte: no sabemos si lo permiten.
+
+SI ALGO FALLA
+- No aparece nada: revisa que el archivo este en bin\win_x64\plugins y no en win_x86.
+- El juego se cierra al arrancar: volve a abrirlo. Despues de dos cierres seguidos el plugin
+  se desactiva solo por una vez.
+- Se cierra con otros plugins que dibujan en pantalla: proba desactivar la superposicion
+  de Steam para ETS2 (clic derecho en el juego > Propiedades > General).
+- Avisos raros o que faltan: algunos mapas cambian los iconos del GPS.
+- El antivirus avisa: no tiene certificado de Windows (es pago) y dibuja dentro del juego. Bajalo solo de
+  la pagina oficial y compara el SHA-256 publicado.
+- Para reportar: manda CabDeck.log, tu camion, tu mapa y una captura.
+
+PROTECCION
+- El archivo va firmado: si alguien lo modifico o se dano, no carga. Baja de nuevo el oficial.
+- Los ajustes se cambian desde la pantalla. Si se edita CabDeck.ini, vuelven a los normales.
+- Es gratis, pero no se puede modificar, vender ni resubir. Ver LICENSE.txt.
+
+PRIVACIDAD
+No manda nada por internet. Guarda en su carpeta los ajustes, un registro y hasta 12 imagenes
+del GPS por sesion, que sirven para corregir los avisos.
+
+Proyecto independiente. Sin relacion con SCS Software, Discord, Spotify ni los fabricantes.
+Se usa bajo tu responsabilidad.
